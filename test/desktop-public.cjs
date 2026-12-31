@@ -17,9 +17,25 @@ async function verify([app, item]) {
   assert.ok(size > 65536);
   const sum = digest.digest('hex');
   console.log('WINDOWS', app, item.version, size, sum);
-  if (item.sha256) assert.equal(sum, item.sha256, app);
+  assert.equal(sum, item.sha256, app);
+  assert.equal(size, item.bytes, app);
 }
 (async()=>{
+  const response=await fetch('https://danielpro.dev/app-catalogue.php',{signal:AbortSignal.timeout(25000)});
+  assert.equal(response.status,200);
+  const items=await response.json();
+  for (const [key,platform] of [['cleandays','android'],['mediapulse','extension']]){
+    const item=items.find(x=>x.app===key);
+    assert.equal(item.platform,platform);
+    assert.equal(item.package,null);
+  }
+  for(const [key,pin] of Object.entries(releases)){
+    const item=items.find(x=>x.app===key);
+    assert.equal(item.platform,'windows');
+    if(item.paused) {assert.equal(item.package,null);continue;}
+    assert.deepEqual(item.package,pin,key);
+  }
+  console.log('Checked catalogue against',Object.keys(releases).length,'Windows references');
   for(const row of Object.entries(releases)) {
     try {await verify(row)} catch(error) {
       process.exitCode=1;
