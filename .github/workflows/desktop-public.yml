@@ -10,7 +10,7 @@ permissions:
   contents: read
 jobs:
   downloads:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -18,7 +18,7 @@ jobs:
           persist-credentials: false
       - run: node test/desktop-public.cjs
   layout:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4

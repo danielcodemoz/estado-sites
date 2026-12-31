@@ -9,7 +9,7 @@ async function verify([app, item]) {
   let size = 0;
   const digest = crypto.createHash('sha256');
   for await (const data of res.body) {
-    if (!size) assert.equal(data.subarray(0,2).toString(), 'MZ', app);
+    if (!size) assert.equal(Buffer.from(data.subarray(0,2)).toString('ascii'), 'MZ', app);
     size += data.length;
     assert.ok(size <= 2147483648);
     digest.update(data);
