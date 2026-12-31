@@ -1,0 +1,29 @@
+name: Public desktop checks
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'test/desktop-public.*'
+      - 'test/web-mobile.cjs'
+      - '.github/workflows/desktop-public.yml'
+permissions:
+  contents: read
+jobs:
+  downloads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node test/desktop-public.cjs
+  layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install --ignore-scripts --no-save playwright@1.56.1
+      - run: npx playwright install chromium
+      - run: node test/web-mobile.cjs

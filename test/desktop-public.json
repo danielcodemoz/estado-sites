@@ -1,0 +1,62 @@
+{
+  "simlab": {
+    "version": "1.0.3",
+    "url": "https://simlab.danielpro.dev/downloads/SimLab-1.0.3-setup.exe",
+    "sha256": "126f271325e20a47718e934094178c14ea2aea1211ba40a177ea46e0da23a7cb"
+  },
+  "dex": {
+    "version": "1.0.0",
+    "url": "https://github.com/danielcodemoz/dex/releases/download/v1.0.0/Dex-Setup.exe",
+    "sha256": "249417f825f67a4d82417d016936b68c7a2c7dc51df1ab80c3839753021ed981"
+  },
+  "framex": {
+    "version": "2.0.0-rc1-Cinema-Beta-07",
+    "url": "https://github.com/danielcodemoz/framex-releases/releases/download/v2.0.0-rc1-cinema-beta.7/FRAMEX-Cinema-Beta-07-Setup-x64.exe",
+    "sha256": "4b2da653f7cc8b0ee4b69e8d292a0912a12e3f84e91e99ec73ccfebd5a82f529"
+  },
+  "ekumi": {
+    "version": "1.0.1",
+    "url": "https://github.com/danielcodemoz/ekumi/releases/download/v1.0.1/EKUMI-Setup.exe",
+    "sha256": "dfe0e32635c89a8b45a0d0b9f1ad9bd26d20029103b75955a0fdff5d7bf33bff"
+  },
+  "apkit": {
+    "version": "0.2.9",
+    "url": "https://github.com/danielcodemoz/apkit-site/releases/download/setup-v0.2.9/APKit-0.2.9-Setup-x64.exe",
+    "sha256": "cffb02719776d9c8a6a205aad40485eea151aae6cb327c28c01e35045deb18ad"
+  },
+  "versa": {
+    "version": "0.1.9",
+    "url": "https://github.com/danielcodemoz/versa/releases/download/v0.1.9/Versa-Setup-0.1.9.exe",
+    "sha256": "56e244dc32a916e52b92503e6b1b886afd8f42339d26cfd605e374975f62e587"
+  },
+  "chatlens": {
+    "version": "0.1.2",
+    "url": "https://chatlens.danielpro.dev/windows/v0.1.2/ChatLens-Setup.exe",
+    "sha256": "c544e35d545185bbf2aacc3be87d3c43eb0598c1090805c0962b922c68e86888"
+  },
+  "youtubedownloader": {
+    "version": "1.3.0",
+    "url": "https://youtubedownloader.danielpro.dev/download/ytDownloader_1.3.0_x64-setup.exe",
+    "sha256": "4e93fb75a987b3bc917b816082cec62b39fbba4fb5ae7ccdf96326343d7c928b"
+  },
+  "aulaview": {
+    "version": "1.4.0",
+    "url": "https://aulaview.danielpro.dev/downloads/AulaView_1.4.0_x64-setup.exe",
+    "sha256": "dd253840a2521550daaf02bcb2da2ffca4b5ad6caa7a258214df39fbae04532a"
+  },
+  "monolog": {
+    "version": "1.0.0",
+    "url": "https://monolog.danielpro.dev/download/Monolog-1.0.0-setup.exe",
+    "sha256": null
+  },
+  "folderx": {
+    "version": "1.0.1",
+    "url": "https://folderx.danielpro.dev/download/FOLDER%20X-Setup-1.0.1.exe",
+    "sha256": null
+  },
+  "tako": {
+    "version": "1.3.0",
+    "url": "https://tako.danielpro.dev/downloads/Tako-1.3.0-x64-Setup.exe",
+    "sha256": null
+  }
+}
